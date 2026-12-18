@@ -1,0 +1,12 @@
+.logo{
+    font-size: 32px;
+    font-weight: 700;
+}
+.logo-link{
+    color: #000000;
+}
+@media (max-width: 480px) {
+    .logo{
+        font-size: 24px;
+    }
+}

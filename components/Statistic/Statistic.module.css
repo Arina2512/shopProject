@@ -1,0 +1,12 @@
+.stat{
+    display: flex;
+    gap: 32px;
+    /*width: 100%;*/
+}
+@media (max-width: 480px) {
+    .stat{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+}

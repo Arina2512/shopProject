@@ -1,0 +1,50 @@
+.form{
+    background-color: black;
+    border-radius: 25px;
+    padding: 36px 64px;
+    max-width: 1240px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+    margin-top: -60px;
+    margin-bottom: -60px;
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.subtitle{
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+    max-width: 500px;
+    text-transform: uppercase;
+}
+.section{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.form__btn{
+    background-color: #FFFFFF;
+    border: white solid 1px;
+    color: black;
+    width: 100%;
+    padding: 15px 70px;
+}
+@media (max-width: 480px) {
+    .form{
+        padding: 30px 20px;
+        margin: 0 20px;
+        margin-top: -60px;
+        margin-bottom: -140px;
+    }
+    .content{
+        flex-direction: column;
+        gap: 16px;
+    }
+    .subtitle{
+        font-size: 32px;
+    }
+}

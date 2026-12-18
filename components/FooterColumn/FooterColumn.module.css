@@ -1,0 +1,39 @@
+.column{
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+.list-title{
+    text-transform: uppercase;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+}
+.list{
+    font-size: 16px;
+}
+.list-item{
+    margin: 10px 0;
+}
+.list-link{
+    color: #6b6e6e;
+    transition: color 0.3s ease;
+}
+.list-link:hover{
+    color: black;
+}
+@media (min-width: 480px) {
+    .list-title{
+        font-size: 14px;
+    }
+    .list{
+        font-size: 14px;
+    }
+    .list-link{
+        color: #6b6e6e;
+        transition: color 0.3s ease;
+    }
+    .list-link:hover{
+        color: black;
+    }
+}

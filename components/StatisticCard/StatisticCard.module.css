@@ -1,0 +1,38 @@
+.stat-card{
+    display: flex;
+    flex-direction: column;
+    border-right: #6b6e6e solid 1px;
+    gap: 10px;
+    padding: 0 32px;
+    /*border: black solid 1px;*/
+}
+.stat-card:first-child{
+    padding: 0 32px 0 0;
+    /*border: black solid 1px;*/
+}
+.stat-card:last-child{
+    border-right: none;
+}
+.value{
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.note{
+    font-size: 16px;
+    color: #6b6e6e;
+}
+@media (max-width: 480px) {
+    .stat-card{
+        padding: 0 20px;
+    }
+    .stat-card:nth-child(2){
+        border-right: none;
+    }
+    .value{
+        font-size: 24px;
+    }
+    .note{
+        font-size: 12px;
+    }
+}

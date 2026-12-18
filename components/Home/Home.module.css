@@ -1,0 +1,38 @@
+.home{
+    background-image: url("../../assets/images/Rectangle2.png");
+    background-size: cover;      /* Картинка заполнит весь блок, сохраняя пропорции */
+    background-position: right center; /* Прижимаем картинку вправо (где модель) */
+    background-repeat: no-repeat;
+    padding: 100px 0;
+    /*border: black solid 1px;*/
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    max-width: 550px;
+    gap: 32px;
+    /*border: black solid 1px;*/
+}
+.home__btn{
+    width: 40%;
+}
+@media (max-width: 480px) {
+    .home{
+        background-color: #F2F0F1;
+        background-image: url("../../assets/images/Rectangle.png");
+        padding-top: 40px;
+        padding-bottom: 520px;
+        background-position: center bottom;
+        background-size: contain;
+    }
+    .home__content{
+        /*max-width: 400px;*/
+        gap: 25px;
+        /*justify-content: center;*/
+        align-items: center;
+        /*border: black solid 1px;*/
+    }
+    .home__btn{
+        width: 100%;
+    }
+}

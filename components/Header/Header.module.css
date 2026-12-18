@@ -1,0 +1,45 @@
+/*header*/
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: #FFFFFF;
+    border: black solid 1px;
+}
+.header__content{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 25px 0;
+}
+
+.header__list{
+    display: flex;
+    gap: 24px;
+}
+.header__list-item{
+    font-size: 16px;
+}
+.header__list-link{
+    color: black;
+    transition: color 0.3s ease;
+}
+.header__list-link:hover{
+    color: #CD6034;
+}
+#header__burger{
+    display: none;
+}
+
+
+@media (max-width: 480px) {
+    .header__content{
+        gap: 20px;
+        padding: 10px 0;
+    }
+    /*в бургер*/
+    .header__list{
+        gap: 10px;
+    }
+}
+

@@ -1,0 +1,32 @@
+.product-section{
+    padding: 50px 0;
+    /*border: #6b6e6e solid 1px;*/
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    /*border: black solid 1px;*/
+}
+.subtitle{
+    font-size: 48px;
+    font-weight: 700;
+}
+.product-section__btn{
+    width: 20%;
+}
+
+@media (max-width: 480px) {
+    .product-section{
+        overflow: hidden;
+        padding: 40px 0;
+        /*border: #6b6e6e solid 1px;*/
+    }
+    .subtitle{
+        font-size: 32px;
+    }
+    .product-section__btn{
+        width: 100%;
+    }
+}

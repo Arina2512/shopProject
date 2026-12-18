@@ -1,0 +1,17 @@
+.product-list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+@media (max-width: 480px){
+    .product-list{
+        /*display: grid;*/
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        /*width: 100%;*/
+    }
+    .product-list .product-card:nth-child(n + 3) {
+        display: none;
+    }
+}

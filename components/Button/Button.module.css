@@ -1,0 +1,27 @@
+.button{
+    /*max-width: 310px;*/
+    max-width: 400px;
+    padding: 15px 50px;
+    background-color: black;
+    border-radius: 30px;
+    border: black solid 1px;
+    font-size: 16px;
+    color: white;
+    transition: all 0.5s ease;
+}
+.button:hover{
+    box-shadow: #6b6e6e 1px 1px 3px;
+    transform: scale(1.1);
+}
+
+/*.form__btn:hover{*/
+/*    box-shadow: #6b6e6e 1px 1px 3px;*/
+/*    transform: scale(1.1);*/
+/*}*/
+
+@media (max-width: 480px) {
+    .button:hover{
+        box-shadow: #6b6e6e 1px 1px 3px;
+        transform: scale(1.05);
+    }
+}

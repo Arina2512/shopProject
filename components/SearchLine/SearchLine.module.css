@@ -1,0 +1,28 @@
+.search-line{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #F0F0F0;
+    padding: 10px 16px;
+    border-radius: 30px;
+    flex-grow: 1;
+    max-width: 570px;
+    width: 100%;
+    border: #6b6e6e solid 1px;
+}
+#header__search-icon{
+    color: #6b6e6e;
+    font-size: 20px;
+}
+.search-input{
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+    color: #6b6e6e;
+}
+
+@media (max-width: 480px) {
+
+}

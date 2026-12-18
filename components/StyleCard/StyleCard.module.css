@@ -1,0 +1,57 @@
+.product-section{
+    display: block;
+    position: relative;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    opacity: 0.9;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: black;
+}
+.product-section:hover{
+    opacity: 1;
+    transform: scale(1.05);
+    box-shadow: #6b6e6e 0px 5px 5px;
+}
+
+.product-name{
+    position: absolute;
+    top: 30px;
+    left: 25px;
+    font-size: 36px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.product-section--casual{
+    background-image: url("../../assets/images/casual.png");
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+.product-section--formal{
+    background-image: url("../../assets/images/form.png");
+    grid-column: 2/4;
+    grid-row: 1/2;
+}
+.product-section--party{
+    background-image: url("../../assets/images/party.png");
+    grid-column: 1/3;
+    grid-row: 2/3;
+}
+.product-section--gym{
+    background-image: url("../../assets/images/gym.png");
+    grid-column: 3/4;
+    grid-row: 2/3;
+}
+
+@media (max-width: 480px) {
+    .product-name{
+        font-size: 24px;
+    }
+    .product-section {
+        grid-column: auto !important;
+        grid-row: auto !important;
+        min-height: 200px;
+    }
+}

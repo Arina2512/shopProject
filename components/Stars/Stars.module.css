@@ -1,0 +1,12 @@
+.rating{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.icons{
+    color: #f9fd00;
+}
+.value{
+    color: black;
+    font-size: 14px;
+}

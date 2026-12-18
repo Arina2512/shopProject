@@ -1,0 +1,28 @@
+.filters{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 20px;
+    padding: 10px 5px;
+    border: #6b6e6e solid 1px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    border: #000000 solid 1px;
+}
+
+.subtitle{
+    font-size: 20px;
+    font-weight: 700;
+    /*text-align: center;*/
+    /*text-transform: uppercase;*/
+    border: #000000 solid 1px;
+}
+
+.icon{
+    width: 24px;
+    height: 24px;
+    border: #000000 solid 1px;
+}

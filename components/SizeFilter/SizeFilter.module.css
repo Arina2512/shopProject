@@ -1,0 +1,26 @@
+.subtitle{
+    font-size: 20px;
+    font-weight: 700;
+    /*text-align: center;*/
+    /*text-transform: uppercase;*/
+    border: #000000 solid 1px;
+}
+.size{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.sizes-section{
+    display: flex;
+    /*flex-direction: column;*/
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.btn-size{
+    padding: 5px 20px;
+    border-radius: 20px;
+    border: none;
+    color: #6b6e6e;
+    background-color: #f6f6f6;
+    transition: all 0.2s ease;
+}
